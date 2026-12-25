@@ -99,3 +99,7 @@ It also provides useful insights into vehicle depreciation and resale value in t
 This project highlights the importance of data analysis and Machine Learning in solving 
 real-world pricing problems and supporting data-driven decision-making.**
 
+PROJECT 6: Heart Disease prediction system using ML. This my main ML project.
+
+I mainly used python,pandas,sklearn,streamlit to developed this project.
+The File name is called app.py. the details of this project are on the above pdf name is called Heart_Disease_ML_Project.pdf . The full details about my main project.
